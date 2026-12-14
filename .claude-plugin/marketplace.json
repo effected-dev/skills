@@ -1,0 +1,6 @@
+{
+	"description": "Agent plugins for effected, the Effect v4 kit",
+	"name": "effected",
+	"owner": { "name": "effected-dev" },
+	"plugins": []
+}
